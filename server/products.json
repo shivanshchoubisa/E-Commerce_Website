@@ -1,0 +1,858 @@
+[
+  {
+    "title": "Classic White T-Shirt",
+    "name": "Premium Cotton T-Shirt",
+    "desc": "Comfortable and stylish white t-shirt made from 100% premium cotton. Perfect for everyday wear.",
+    "img": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500",
+    "price": {
+      "org": 29.99,
+      "mrp": 39.99,
+      "off": 25
+    },
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "category": ["Men", "Clothing", "T-Shirts"]
+  },
+  {
+    "title": "Blue Denim Jeans",
+    "name": "Slim Fit Blue Jeans",
+    "desc": "Classic blue jeans with modern slim fit design. Made from high-quality denim fabric.",
+    "img": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500",
+    "price": {
+      "org": 49.99,
+      "mrp": 69.99,
+      "off": 28
+    },
+    "sizes": ["28", "30", "32", "34", "36"],
+    "category": ["Men", "Clothing", "Jeans"]
+  },
+  {
+    "title": "Black Leather Jacket",
+    "name": "Classic Leather Jacket",
+    "desc": "Stylish black leather jacket with a timeless design. Perfect for any occasion.",
+    "img": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500",
+    "price": {
+      "org": 199.99,
+      "mrp": 299.99,
+      "off": 33
+    },
+    "sizes": ["S", "M", "L", "XL"],
+    "category": ["Men", "Clothing", "Jackets"]
+  },
+  {
+    "title": "White Sneakers",
+    "name": "Comfortable Running Shoes",
+    "desc": "Lightweight and comfortable white sneakers perfect for daily wear and sports activities.",
+    "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+    "price": {
+      "org": 79.99,
+      "mrp": 99.99,
+      "off": 20
+    },
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "category": ["Men", "Footwear", "Sneakers"]
+  },
+  {
+    "title": "Summer Dress",
+    "name": "Floral Print Summer Dress",
+    "desc": "Beautiful floral print summer dress made from breathable fabric. Perfect for warm weather.",
+    "img": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500",
+    "price": {
+      "org": 39.99,
+      "mrp": 59.99,
+      "off": 33
+    },
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "category": ["Women", "Clothing", "Dresses"]
+  },
+  {
+    "title": "Organic Cotton Crewneck T-Shirt",
+    "name": "Eco-Soft Tee",
+    "desc": "Ultra-soft t-shirt made from GOTS-certified organic cotton. Lightweight and breathable for all-day comfort. Available in Earth Tones.",
+    "img": "https://www.sourcecollections.com/cdn/shop/products/source-organic-cotton-crew-neck-tshirt-black-1_819x1024.jpg?v=1724827605",
+    "price": {
+      "org": 35.00,
+      "mrp": 50.00,
+      "off": 30
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "T-Shirts",
+      "Sustainable"
+    ],
+    "color": "White"
+  },
+  {
+    "title": "Slim Fit Stretch Denim Jeans",
+    "name": "The Voyager Jean",
+    "desc": "Classic 5-pocket jeans with a modern slim fit and added stretch for flexibility. Perfect for a sharp, yet comfortable look.",
+    "img": "https://shopduer.co.uk/cdn/shop/files/MFLS5021-PERFORMANCE-DENIM-SLIM-TIDAL_3140-FT3.jpg?v=1732190570",
+    "price": {
+      "org": 79.99,
+      "mrp": 99.99,
+      "off": 20
+    },
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "category": [
+      "Men",
+      "Clothing",
+      "Jeans",
+      "Denim"
+    ],
+    "color": "Dark Wash"
+  },
+  {
+    "title": "Chunky Knit Oversized Cardigan",
+    "name": "Cozy Weekend Cardigan",
+    "desc": "A heavy, oversized knit cardigan with large buttons and ribbed cuffs. Ideal for cozying up on cooler days. Wool blend.",
+    "img": "https://i.etsystatic.com/28878616/r/il/448cd4/3176532684/il_fullxfull.3176532684_bq4z.jpg",
+    "price": {
+      "org": 89.90,
+      "mrp": 129.00,
+      "off": 30
+    },
+    "sizes": [
+      "S/M",
+      "M/L"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "Sweaters",
+      "Outerwear"
+    ],
+    "color": "Beige"
+  },
+  {
+    "title": "Tailored Wool Blend Blazer",
+    "name": "The Executive Blazer",
+    "desc": "Impeccably tailored blazer with a modern, single-button closure. Made from a premium wool blend for a sharp, professional appearance.",
+    "img": "https://media.johnlewiscontent.com/i/JohnLewis/010593022?fmt=auto&$background-off-white$",
+    "price": {
+      "org": 149.99,
+      "mrp": 219.99,
+      "off": 32
+    },
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "category": [
+      "Men",
+      "Clothing",
+      "Suits & Blazers",
+      "Formal"
+    ],
+    "color": "Black"
+  },
+  {
+    "title": "High-Waisted Pleated Midi Skirt",
+    "name": "The Riviera Skirt",
+    "desc": "Flowing midi skirt with delicate knife pleats and an elastic high waistband. Perfect for a chic, airy look. Fully lined.",
+    "img": "https://www.veromoda.in/cdn/shop/files/901366102_g0.jpg?v=1745716273&width=2048",
+    "price": {
+      "org": 55.50,
+      "mrp": 75.00,
+      "off": 26
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "Skirts",
+      "Bottoms"
+    ],
+    "color": "Emerald Green"
+  },
+  {
+    "title": "Waterproof Technical Rain Jacket",
+    "name": "The Stormbreaker",
+    "desc": "Lightweight, breathable, and fully waterproof jacket with taped seams and an adjustable hood. Ideal for hiking and commuting.",
+    "img": "https://m.media-amazon.com/images/I/71nlSaH0giL._AC_UY1100_.jpg",
+    "price": {
+      "org": 120.00,
+      "mrp": 180.00,
+      "off": 33
+    },
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "category": [
+      "Unisex",
+      "Clothing",
+      "Jackets",
+      "Outerwear",
+      "Sportswear"
+    ],
+    "color": "Bright Yellow"
+  },
+  {
+    "title": "Classic Polo Shirt",
+    "name": "The Weekend Polo",
+    "desc": "Perennial favorite piqué cotton polo shirt with a two-button placket and signature embroidered logo.",
+    "img": "https://nobero.com/cdn/shop/files/Burgundy_3ff38983-0443-44da-8912-4da58ce9edda.jpg?v=1761643408",
+    "price": {
+      "org": 49.50,
+      "mrp": 65.00,
+      "off": 24
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": [
+      "Men",
+      "Clothing",
+      "Tops",
+      "Casual"
+    ],
+    "color": "Deep Red"
+  },
+  {
+    "title": "A-Line Faux Leather Mini Dress",
+    "name": "The Rocker Dress",
+    "desc": "Edgy A-line mini dress made from soft, high-quality faux leather. Features a back zipper closure and scoop neck.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMxm0RTDISH99s2UZOAndw4WYle3kgRFsOiA&s",
+    "price": {
+      "org": 69.99,
+      "mrp": 95.00,
+      "off": 26
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "Dresses",
+      "Party"
+    ],
+    "color": "Black"
+  },
+  {
+    "title": "Performance Athletic Shorts",
+    "name": "The Marathon Short",
+    "desc": "Quick-drying athletic shorts with built-in mesh liner and a zippered back pocket. Perfect for running and training.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYYM8FDK-T-7TyG94VP6HotaZakeokirl0VQ&s",
+    "price": {
+      "org": 39.99,
+      "mrp": 50.00,
+      "off": 20
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": [
+      "Men",
+      "Clothing",
+      "Shorts",
+      "Sportswear"
+    ],
+    "color": "Charcoal Grey"
+  },
+  {
+    "title": "Cashmere Blend Turtleneck Sweater",
+    "name": "The Luxe Turtleneck",
+    "desc": "Incredibly soft and warm sweater made from a fine cashmere and wool blend. Classic fit and ribbed turtleneck.",
+    "img": "https://i.pinimg.com/736x/43/b5/3d/43b53dd74e6e7c44b1eba2bcb1cdcf52.jpg",
+    "price": {
+      "org": 119.00,
+      "mrp": 175.00,
+      "off": 32
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "Sweaters",
+      "Knitwear"
+    ],
+    "color": "Camel"
+  },
+  {
+    "title": "Straight Fit Chino Pants",
+    "name": "The Business Casual Chino",
+    "desc": "Versatile chino pants with a straight leg and comfortable stretch fabric. Garment-dyed for a rich color.",
+    "img": "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/210674s.jpg?im=Resize,width=750",
+    "price": {
+      "org": 59.99,
+      "mrp": 79.99,
+      "off": 25
+    },
+    "sizes": [
+      "30/32",
+      "32/32",
+      "34/34",
+      "36/34"
+    ],
+    "category": [
+      "Men",
+      "Clothing",
+      "Pants",
+      "Business Casual"
+    ],
+    "color": "Navy Blue"
+  },
+  {
+    "title": "Floral Print Wrap Dress",
+    "name": "The Summer Breeze Dress",
+    "desc": "Light and airy midi wrap dress with a vibrant floral print. Perfect for weddings or garden parties. V-neckline.",
+    "img": "https://www.axparis.com/cdn/shop/files/1676979614_Multi-Floral-Printed-Short-Sleeve-Belted-Wrap-Midi-Dress-11_800x.jpg?v=1738171320",
+    "price": {
+      "org": 75.00,
+      "mrp": 100.00,
+      "off": 25
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "Dresses",
+      "Summer"
+    ],
+    "color": "Blue/Pink Floral"
+  },
+  {
+    "title": "Heavyweight Hooded Sweatshirt",
+    "name": "The Essential Hoodie",
+    "desc": "Classic pullover hoodie made with a thick, soft fleece lining. Double-lined hood and large front pocket.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxPecYfNBoi3J1057SKH-9o60ckEsM4T2ZdQ&s",
+    "price": {
+      "org": 55.00,
+      "mrp": 70.00,
+      "off": 21
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "category": [
+      "Unisex",
+      "Clothing",
+      "Sweatshirts",
+      "Casual"
+    ],
+    "color": "Jet Black"
+  },
+  {
+    "title": "High-Rise Skinny Ankle Pants",
+    "name": "The Workday Pant",
+    "desc": "Flattering high-rise skinny pants that hit at the ankle. Stretch fabric for comfort and a clean, professional finish.",
+    "img": "https://imagescdn.pantaloons.com/img/app/product/9/911813-11282140.jpg?auto=format&w=450",
+    "price": {
+      "org": 45.00,
+      "mrp": 60.00,
+      "off": 25
+    },
+    "sizes": [
+      "0",
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "Pants",
+      "Business"
+    ],
+    "color": "Burgundy"
+  },
+  {
+    "title": "Quilted Puffer Vest",
+    "name": "The Alpine Vest",
+    "desc": "Lightweight yet warm puffer vest with synthetic insulation. Ideal for layering in transitional weather. Water-resistant shell.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLX1A_FANifUr32PCPoKQI2clTLm_UChBipw&s",
+    "price": {
+      "org": 65.99,
+      "mrp": 99.99,
+      "off": 34
+    },
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": [
+      "Men",
+      "Clothing",
+      "Vests",
+      "Outerwear"
+    ],
+    "color": "Olive Green"
+  },
+  {
+    "title": "Ribbed Knit Tank Top",
+    "name": "The Essential Rib Tank",
+    "desc": "Simple yet stylish ribbed knit tank top with a slight scoop neck. Perfect for layering or wearing solo in summer.",
+    "img": "https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/28031276/2024/3/5/90ecf0f3-f380-4348-916c-45d4a1207ca51709606693367BerryBirdCropTop1.jpg",
+    "price": {
+      "org": 18.00,
+      "mrp": 25.00,
+      "off": 28
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "Tops",
+      "Basics"
+    ],
+    "color": "Sky Blue"
+  },
+  {
+    "title": "Linen Blend Button-Down Shirt",
+    "name": "The Coastal Shirt",
+    "desc": "Lightweight long-sleeve shirt made from a breathable linen and cotton blend. Relaxed fit, perfect for warm climates.",
+    "img": "https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/2024/SEPTEMBER/25/YTuITGa8_d8acf8cf1df04927b67f2e90400c1e09.jpg",
+    "price": {
+      "org": 55.00,
+      "mrp": 75.00,
+      "off": 27
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": [
+      "Men",
+      "Clothing",
+      "Shirts",
+      "Casual"
+    ],
+    "color": "White/Blue Stripe"
+  },
+  {
+    "title": "Wide Leg Cropped Trousers",
+    "name": "The Palazzo Trouser",
+    "desc": "Fashion-forward wide-leg trousers with a comfortable cropped length. High-waisted and features a hidden side zipper.",
+    "img": "https://cdn.media.amplience.net/i/whitestuff/440430-KHAKI_GRN-L?fmt=auto&qlt=default&w=768",
+    "price": {
+      "org": 68.00,
+      "mrp": 90.00,
+      "off": 24
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "Pants",
+      "Fashion"
+    ],
+    "color": "Grey Check"
+  },
+  {
+    "title": "Fleece Lined Winter Gloves",
+    "name": "The Arctic Mitt",
+    "desc": "Extremely warm gloves with a durable, water-resistant exterior and a soft, thick fleece lining. Touch-screen compatible fingertips.",
+    "img": "https://m.media-amazon.com/images/I/51FTkFtRRcL._AC_UY1100_.jpg",
+    "price": {
+      "org": 29.99,
+      "mrp": 45.00,
+      "off": 33
+    },
+    "sizes": [
+      "One Size"
+    ],
+    "category": [
+      "Unisex",
+      "Accessories",
+      "Gloves",
+      "Winter"
+    ],
+    "color": "Black"
+  },
+  {
+    "title": "Asymmetric Hem Tunic Top",
+    "name": "The Modern Tunic",
+    "desc": "Long-sleeve tunic with a contemporary asymmetric hemline. Drapes beautifully and pairs well with leggings or skinny pants.",
+    "img": "https://i5.walmartimages.com/asr/b198c254-5b48-4881-a999-fb5593a57581.aa7375860ccaf6952e9033727087d7ac.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+    "price": {
+      "org": 42.00,
+      "mrp": 55.00,
+      "off": 24
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "Tops",
+      "Tunics"
+    ],
+    "color": "Heather Grey"
+  },
+  {
+    "title": "Classic Trench Coat",
+    "name": "The Heritage Trench",
+    "desc": "Iconic double-breasted trench coat with a belted waist and storm shield. Water-repellent cotton blend.",
+    "img": "https://shop.mango.com/assets/rcs/pics/static/T1/fotos/S/17075789_99.jpg?imwidth=2048&imdensity=1&ts=1752744749994",
+    "price": {
+      "org": 179.00,
+      "mrp": 250.00,
+      "off": 28
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "Coats",
+      "Outerwear"
+    ],
+    "color": "Khaki"
+  },
+  {
+    "title": "Waffle Knit Long Sleeve Henley",
+    "name": "The Fireside Henley",
+    "desc": "Textured waffle knit long sleeve shirt with a three-button placket. Great as a base layer or worn casually.",
+    "img": "https://freeflyapparel.com/cdn/shop/files/front-240701_FreeFly_Fall24_12311_copy.webp?v=1722521545&width=1440",
+    "price": {
+      "org": 32.50,
+      "mrp": 45.00,
+      "off": 27
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": [
+      "Men",
+      "Clothing",
+      "Tops",
+      "Casual"
+    ],
+    "color": "Dusty Blue"
+  },
+  {
+    "title": "Athleisure Cropped Leggings",
+    "name": "The Studio 7/8 Legging",
+    "desc": "High-performance leggings with moisture-wicking technology and a wide, supportive waistband. Perfect for yoga and gym.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ9bOryGs3fUsm-cebg1ujBe7fzpzxQQmh8A&s",
+    "price": {
+      "org": 59.00,
+      "mrp": 80.00,
+      "off": 26
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "Sportswear",
+      "Leggings"
+    ],
+    "color": "Navy Blue"
+  },
+  {
+    "title": "Camp Collar Hawaiian Shirt",
+    "name": "The Tropical Button-Up",
+    "desc": "Relaxed fit short-sleeve shirt with a classic camp collar and a bold, tropical print. Ideal for vacation wear.",
+    "img": "https://m.media-amazon.com/images/I/610iyllqtOL._AC_UY1100_.jpg",
+    "price": {
+      "org": 45.00,
+      "mrp": 60.00,
+      "off": 25
+    },
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "category": [
+      "Men",
+      "Clothing",
+      "Shirts",
+      "Summer"
+    ],
+    "color": "Red/White Floral Print"
+  },
+  {
+    "title": "Jersey Knit Jumpsuit",
+    "name": "The Easy Jumpsuit",
+    "desc": "Comfortable, soft jersey knit jumpsuit with an elasticated waist and tapered leg. Easy to dress up or down.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSApUgV5-Ot1Gf5iLhTpbybzCTKiYr6nR1fzA&s",
+    "price": {
+      "org": 79.99,
+      "mrp": 109.99,
+      "off": 27
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "category": [
+      "Women",
+      "Clothing",
+      "Jumpsuits",
+      "Casual"
+    ],
+    "color": "Black"
+  },
+  {
+    "title": "Wool Flat Cap",
+    "name": "The Peaky Cap",
+    "desc": "Traditional style flat cap made from a rich, textured wool blend. Fully lined interior.",
+    "img": "https://images-cdn.ubuy.co.in/633caefc9ba72b7b846f38fd-wool-newsboy-caps-men-herringbone-flat.jpg",
+    "price": {
+      "org": 29.00,
+      "mrp": 40.00,
+      "off": 27
+    },
+    "sizes": [
+      "S/M",
+      "M/L"
+    ],
+    "category": [
+      "Men",
+      "Accessories",
+      "Hats"
+    ],
+    "color": "Brown Herringbone"
+  },
+  {
+    "title": "Micro-Fleece Half-Zip Pullover",
+    "name": "The Trail Fleece",
+    "desc": "Warm and lightweight micro-fleece pullover with a high neck and half-zip closure. Perfect for outdoor activities.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQympuImQxJrhokVugop-jS3DhOTLUzZuZnUA&s",
+    "price": {
+      "org": 40.00,
+      "mrp": 55.00,
+      "off": 27
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "category": [
+      "Unisex",
+      "Clothing",
+      "Fleece",
+      "Outdoor"
+    ],
+    "color": "Forest Green"
+  },
+  {
+    "title": "Slim Fit Oxford Shirt",
+    "name": "The Professional Oxford",
+    "desc": "Essential button-down shirt in durable yet soft Oxford cotton. Slim-fit tailoring for a contemporary look.",
+    "img": "https://us.dockers.com/cdn/shop/files/Delft-Stretch-Oxford-Shirt-Slim-Fit-front-295990001_900x1125_crop_center.png?v=1761318672",
+    "price": {
+      "org": 65.00,
+      "mrp": 85.00,
+      "off": 23
+    },
+    "sizes": [
+      "15",
+      "15.5",
+      "16",
+      "16.5"
+    ],
+    "category": [
+      "Men",
+      "Clothing",
+      "Shirts",
+      "Formal"
+    ],
+    "color": "Light Pink"
+  },
+  {
+    "title": "Unisex Performance Running Shoe",
+    "name": "The Cloud Runner 3.0",
+    "desc": "Lightweight, cushioned running shoe with a responsive foam midsole and a breathable knit upper. Ideal for long-distance road running. Features a neutral gait type.",
+    "img": "https://www.asics.co.in/media/catalog/product/4/5/4550457100960_1.jpg",
+    "price": {
+      "org": 135.00,
+      "mrp": 180.00,
+      "off": 25
+    },
+    "sizes": [
+      "US 7",
+      "US 8",
+      "US 9",
+      "US 10",
+      "US 11",
+      "US 12"
+    ],
+    "category": [
+      "Unisex",
+      "Footwear",
+      "Sportswear",
+      "Running"
+    ],
+    "material": "Engineered Mesh/Rubber"
+  },
+  {
+    "title": "Women's Classic Leather High Heels",
+    "name": "The Manhattan Pump",
+    "desc": "Elegant 4-inch stiletto pump crafted from genuine Italian leather. Features a pointed toe and cushioned insole for comfort. Perfect for formal and business wear.",
+    "img": "https://m.media-amazon.com/images/I/61TU-yS-PnL._AC_UY900_.jpg",
+    "price": {
+      "org": 119.99,
+      "mrp": 175.00,
+      "off": 31
+    },
+    "sizes": [
+      "US 6",
+      "US 7",
+      "US 8",
+      "US 9",
+      "US 10"
+    ],
+    "category": [
+      "Women",
+      "Footwear",
+      "Heels",
+      "Formal"
+    ],
+    "material": "Leather/Suede"
+  },
+  {
+    "title": "Men's Chelsea Leather Boots",
+    "name": "The Metropolitan Boot",
+    "desc": "Timeless ankle-high Chelsea boot with elastic side panels and a pull tab. Made with premium oiled leather and a durable rubber outsole. Versatile for casual or smart-casual looks.",
+    "img": "https://m.media-amazon.com/images/I/81xIu2rXwWL._AC_UY1000_.jpg",
+    "price": {
+      "org": 169.50,
+      "mrp": 225.00,
+      "off": 25
+    },
+    "sizes": [
+      "US 8",
+      "US 9",
+      "US 10",
+      "US 11",
+      "US 12"
+    ],
+    "category": [
+      "Men",
+      "Footwear",
+      "Boots",
+      "Leather"
+    ],
+    "material": "Oiled Leather/Rubber"
+  },
+  {
+    "title": "Children's Light-Up Velcro Sneakers",
+    "name": "Astro Kicks",
+    "desc": "Fun, durable toddler sneakers with flashing LED lights in the sole. Features two easy-to-use velcro straps for quick on and off. Perfect for active play.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGHbZFNpnwZpjTxBVUY-TuQaEMBFm-s68dUw&s",
+    "price": {
+      "org": 39.99,
+      "mrp": 59.99,
+      "off": 33
+    },
+    "sizes": [
+      "K 8",
+      "K 9",
+      "K 10",
+      "K 11",
+      "K 12"
+    ],
+    "category": [
+      "Kids",
+      "Footwear",
+      "Sneakers",
+      "Casual"
+    ],
+    "material": "Synthetic/Rubber"
+  },
+  {
+    "title": "Unisex Waterproof Hiking Sandals",
+    "name": "The River Trekker",
+    "desc": "Rugged open-toe sports sandal with adjustable quick-dry straps and a deep-tread rubber sole for excellent traction on wet and uneven terrain. Perfect for hiking and water sports.",
+    "img": "https://contents.mediadecathlon.com/p180505/563a4fb110e56f2b0c0c711bc8678121/p180505.jpg",
+    "price": {
+      "org": 55.00,
+      "mrp": 70.00,
+      "off": 21
+    },
+    "sizes": [
+      "US M 7/W 8",
+      "US M 9/W 10",
+      "US M 11/W 12"
+    ],
+    "category": [
+      "Unisex",
+      "Footwear",
+      "Sandals",
+      "Outdoor"
+    ],
+    "material": "Neoprene/EVA/Rubber"
+  }
+]
+
